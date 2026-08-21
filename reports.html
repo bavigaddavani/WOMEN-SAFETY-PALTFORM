@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Reports | SafeHer Admin</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-shield-heart"></i>
+
+        <h2>SafeHer Admin</h2>
+
+    </div>
+
+    <nav>
+
+        <a href="admin-dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="#" id="logoutBtn">
+            Logout
+        </a>
+
+    </nav>
+
+</header>
+
+
+<div class="dashboard">
+
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>Admin Panel</h2>
+
+        <ul>
+
+            <li>
+                <a href="admin-dashboard.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+            </li>
+
+
+            <li>
+                <a href="reports.html">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Reports
+
+                </a>
+            </li>
+
+
+            <li>
+                <a href="user-dashboard.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    User View
+
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+
+        <h1>
+            Safety Reports
+        </h1>
+
+
+        <p>
+            View overall platform performance and emergency response statistics.
+        </p>
+
+
+        <br>
+
+
+        <!-- Report Cards -->
+
+
+        <div class="dashboard-cards">
+
+
+            <div class="dashboard-card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3>
+                    Total Users
+                </h3>
+
+                <p id="reportUsers">
+                    0
+                </p>
+
+            </div>
+
+
+
+            <div class="dashboard-card">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h3>
+                    Total Alerts
+                </h3>
+
+                <p id="reportAlerts">
+                    0
+                </p>
+
+            </div>
+
+
+
+            <div class="dashboard-card">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <h3>
+                    Volunteers
+                </h3>
+
+                <p>
+                    3
+                </p>
+
+            </div>
+
+
+
+            <div class="dashboard-card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>
+                    Safe Zones
+                </h3>
+
+                <p>
+                    3
+                </p>
+
+            </div>
+
+
+        </div>
+        
+        <!-- Detailed Reports -->
+
+        <div class="profile-card">
+
+            <h2>
+                Emergency Alert Reports
+            </h2>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Alert ID
+                            </th>
+
+                            <th>
+                                User
+                            </th>
+
+                            <th>
+                                Date
+                            </th>
+
+                            <th>
+                                Time
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="reportTableBody">
+
+                        <!-- Reports loaded by JavaScript -->
+
+                    </tbody>
+
+
+                </table>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Performance Summary -->
+
+
+        <div class="profile-card">
+
+
+            <h2>
+                Platform Performance
+            </h2>
+
+
+            <ul style="line-height:2;">
+
+                <li>
+                    Faster emergency response through SOS alerts
+                </li>
+
+                <li>
+                    Community-based volunteer assistance
+                </li>
+
+                <li>
+                    Real-time location sharing support
+                </li>
+
+                <li>
+                    Centralized emergency monitoring
+                </li>
+
+            </ul>
+
+
+        </div>
+
+
+
+        <br>
+
+
+        <a href="admin-dashboard.html"
+           class="btn-primary">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Admin Dashboard
+
+        </a>
+
+
+    </main>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function(){
+
+
+    const users =
+    JSON.parse(localStorage.getItem("safeherUsers")) || [];
+
+
+    const alerts =
+    JSON.parse(localStorage.getItem("safeherAlerts")) || [];
+
+
+
+    document.getElementById("reportUsers").textContent =
+    users.length;
+
+
+
+    document.getElementById("reportAlerts").textContent =
+    alerts.length;
+
+
+
+    const table =
+    document.getElementById("reportTableBody");
+
+
+
+    alerts.forEach(alert => {
+
+
+        table.innerHTML += `
+
+        <tr>
+
+            <td>
+                ${alert.id}
+            </td>
+
+
+            <td>
+                ${alert.user}
+            </td>
+
+
+            <td>
+                ${alert.date}
+            </td>
+
+
+            <td>
+                ${alert.time}
+            </td>
+
+
+            <td>
+                ${alert.status}
+            </td>
+
+        </tr>
+
+        `;
+
+
+    });
+
+
+
+});
+
+</script>
+
+
+</body>
+
+</html>

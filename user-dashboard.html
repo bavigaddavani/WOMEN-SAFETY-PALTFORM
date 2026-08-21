@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Dashboard | SafeHer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-shield-heart"></i>
+
+        <h2>SafeHer</h2>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="#" id="logoutBtn">Logout</a>
+
+    </nav>
+
+</header>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>User Panel</h2>
+
+        <ul>
+
+            <li>
+                <a href="#profile">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="#emergency">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    Emergency
+                </a>
+            </li>
+
+            <li>
+                <a href="#contacts">
+                    <i class="fa-solid fa-phone"></i>
+                    Contacts
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <h1>Welcome</h1>
+
+        <h2 id="userName">User</h2>
+
+        <!-- Profile -->
+
+        <div class="profile-card" id="profile">
+
+            <h2>My Profile</h2>
+
+            <p><strong>Name:</strong> <span id="profileName"></span></p>
+
+            <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+
+            <p><strong>Phone:</strong> <span id="profilePhone"></span></p>
+
+        </div>
+
+        <br>
+
+        <!-- SOS -->
+
+        <div class="profile-card" id="emergency">
+
+            <h2>Emergency SOS</h2>
+
+            <p>
+                Press the button below to send your live location to the SafeHer Admin.
+            </p>
+
+            <button id="sosButton" class="sos-button">
+
+                🚨 SEND SOS
+
+            </button>
+
+        </div>
+
+        <br>
+
+        <!-- Emergency Contact -->
+
+        <div class="profile-card" id="contacts">
+
+            <h2>Emergency Contact</h2>
+
+            <p>
+
+                <strong>Name:</strong>
+
+                <span id="emergencyNameDisplay"></span>
+
+            </p>
+
+            <p>
+
+                <strong>Phone:</strong>
+
+                <span id="emergencyPhoneDisplay"></span>
+
+            </p>
+
+        </div>
+
+        <br>
+
+        <!-- Safety Tips -->
+
+        <div class="profile-card">
+
+            <h2>Safety Tips</h2>
+
+            <ul>
+
+                <li>✔ Keep your phone charged.</li>
+
+                <li>✔ Share your live location with trusted people.</li>
+
+                <li>✔ Avoid isolated places at night.</li>
+
+                <li>✔ Use the SOS button during emergencies.</li>
+
+            </ul>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

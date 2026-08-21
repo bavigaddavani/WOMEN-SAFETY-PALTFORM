@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Dashboard | SafeHer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-shield-heart"></i>
+        <h2>SafeHer</h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+
+</header>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->                                                                                                                                                                                        
+                </a>
+            </li>
+
+            <li> 
+                <a href="profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    My Profile
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <h1>Volunteer Dashboard</h1>
+
+        <p>
+            Welcome! Review nearby emergency requests and respond as quickly as possible.
+        </p>
+
+        <br>
+
+        <!-- Volunteer Information -->
+
+        <div class="profile-card">
+
+            <h2>Volunteer Information</h2>
+
+            <p><strong>Name:</strong> <span id="volunteerName">Volunteer</span></p>
+
+            <p><strong>Status:</strong>
+                <span class="badge badge-success">
+                    Available
+                </span>
+            </p>
+
+            <p><strong>Area:</strong> Current Location</p>
+
+        </div>
+
+        <!-- Emergency Requests -->
+
+        <div class="profile-card">
+
+            <h2>Emergency Requests</h2>
+
+            <div id="volunteerAlerts">
+
+                <div class="alert-card">
+
+                    <h3>Emergency Alert</h3>
+
+                    <p><strong>User:</strong> Demo User</p>
+
+                    <p><strong>Location:</strong> Current GPS Location</p>
+
+                    <p><strong>Status:</strong>
+                        <span class="badge badge-warning">
+                            Waiting
+                        </span>
+                    </p>
+
+                    <br>
+
+                    <button class="btn-success">
+                        Accept Request
+                    </button>
+
+                    <button class="btn-danger">
+                        Decline
+                    </button>
+
+                </div>
+                            </div>
+
+        </div>
+
+        <!-- Completed Requests -->
+
+        <div class="profile-card">
+
+            <h2>Completed Requests</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Alert ID</th>
+                            <th>User</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1001</td>
+                            <td>Demo User</td>
+                            <td>05-08-2026</td>
+                            <td>
+                                <span class="badge badge-success">
+                                    Completed
+                                </span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <br>
+
+            <a href="index.html" class="btn-primary">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Home
+            </a>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const volunteerName = document.getElementById("volunteerName");
+
+    const user = JSON.parse(localStorage.getItem("loggedInUser"));
+
+    if (volunteerName && user) {
+        volunteerName.textContent = user.name;
+    }
+
+});
+</script>
+
+</body>
+</html>

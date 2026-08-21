@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alert History | SafeHer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-shield-heart"></i>
+        <h2>SafeHer</h2>
+    </div>
+
+    <nav>
+        <a href="user-dashboard.html">Dashboard</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+
+</header>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>Dashboard</h2>
+
+        <ul>
+
+            <li>
+                <a href="user-dashboard.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    My Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="contacts.html">
+                    <i class="fa-solid fa-address-book"></i>
+                    Emergency Contacts
+                </a>
+            </li>
+
+            <li>
+                <a href="sos.html">
+                    <i class="fa-solid fa-bell"></i>
+                    SOS
+                </a>
+            </li>
+
+            <li>
+                <a href="alert-history.html">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    Alert History
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <h1>Emergency Alert History</h1>
+
+        <div class="profile-card">
+
+            <p>
+                Below is the list of all emergency alerts triggered by the user.
+            </p>
+
+            <br>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Alert ID</th>
+                            <th>User</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="alertHistory">
+
+                        <!-- Alerts will be loaded automatically from script.js -->
+
+                    </tbody>
+                                        </tbody>
+
+                </table>
+
+            </div>
+
+            <br>
+
+            <a href="user-dashboard.html" class="btn-primary">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Dashboard
+            </a>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

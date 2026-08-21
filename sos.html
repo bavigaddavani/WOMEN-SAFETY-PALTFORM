@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOS Emergency | SafeHer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-shield-heart"></i>
+        <h2>SafeHer</h2>
+    </div>
+
+    <nav>
+        <a href="user-dashboard.html">Dashboard</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+
+</header>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>Dashboard</h2>
+
+        <ul>
+
+            <li><a href="user-dashboard.html">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </a></li>
+
+            <li><a href="profile.html">
+                <i class="fa-solid fa-user"></i> My Profile
+            </a></li>
+
+            <li><a href="contacts.html">
+                <i class="fa-solid fa-address-book"></i> Emergency Contacts
+            </a></li>
+
+            <li><a href="sos.html">
+                <i class="fa-solid fa-bell"></i> SOS
+            </a></li>
+
+            <li><a href="alert-history.html">
+                <i class="fa-solid fa-clock-rotate-left"></i> Alert History
+            </a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <h1>Emergency SOS</h1>
+
+        <div class="profile-card">
+
+            <p>
+                Press the SOS button below to send an emergency alert with your
+                current location.
+            </p>
+
+            <br>
+
+            <div class="sos-section">
+
+                <button
+                    id="sosButton"
+                    class="sos-button">
+
+                    SOS
+
+                </button>
+
+            </div>
+
+            <br>
+
+            <div
+                id="statusBox"
+                class="status-box">
+
+                <h3>Status</h3>
+
+                <p>
+                    No emergency alert has been sent.
+                </p>
+
+            </div>
+
+            <br>
+
+            <button
+                id="locationButton"
+                class="btn-primary">
+
+                Get Current Location
+
+            </button>
+
+            <br><br>
+
+            <div class="form-group">
+
+                <label>Latitude</label>
+
+                <input
+                    type="text"
+                    id="latitude"
+                    readonly>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Longitude</label>
+
+                <input
+                    type="text"
+                    id="longitude"
+                    readonly>
+
+            </div>
+                        <a
+                id="mapLink"
+                href="#"
+                target="_blank">
+
+                Open Current Location in Google Maps
+
+            </a>
+
+        </div>
+
+        <!-- Safety Instructions -->
+
+        <div class="profile-card">
+
+            <h2>Emergency Safety Tips</h2>
+
+            <ul style="padding-left:20px; line-height:2;">
+
+                <li>Stay calm and move to a safe location if possible.</li>
+
+                <li>Use the SOS button only during emergencies.</li>
+
+                <li>Keep your phone charged and location services enabled.</li>
+
+                <li>Inform trusted family members after sending an alert.</li>
+
+                <li>Follow instructions from responders or emergency services.</li>
+
+            </ul>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
